@@ -49,11 +49,13 @@ h2{font-size:clamp(1.75rem,3.2vw,2.75rem);line-height:1.12;letter-spacing:-.022e
 h3{font-size:clamp(1.375rem,2vw,1.75rem);line-height:1.2;letter-spacing:-.012em}
 .job p,.body p{max-width:34em}
 .job p{margin-top:.8rem;color:var(--quiet)}
-.body p+p{margin-top:.6rem}
+.job .done{color:var(--ink)}
+.body p+p:last-child{margin-top:.6rem}
+.body p+p{margin-top:1.1rem}
 .last h2{font-size:clamp(2rem,4.6vw,4rem);line-height:1.08;letter-spacing:-.03em;max-width:17ch}
 .last p{margin-top:1.5rem;color:var(--quiet)}
 .mail{margin-top:1.5rem;font-size:clamp(1.25rem,2.4vw,2rem);letter-spacing:-.012em}
-footer{margin-top:clamp(4rem,6vw,5.5rem);padding-block:2rem 2.5rem;color:var(--quiet);font-size:1rem}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.25rem 2rem;margin-top:clamp(4rem,6vw,5.5rem);padding-block:2rem 2.5rem;color:var(--quiet);font-size:1rem}
 @media (max-width:760px){.split{grid-template-columns:1fr;row-gap:2rem}h2{max-width:none}.drawing{stroke-width:.7}}
 @media (prefers-reduced-motion:no-preference){.top{animation:draw 1.8s cubic-bezier(.3,.1,.2,1) both}@keyframes draw{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}}
 </style>
@@ -107,34 +109,28 @@ footer{margin-top:clamp(4rem,6vw,5.5rem);padding-block:2rem 2.5rem;color:var(--q
     <div>
         <article class="job">
           <h3>Decide what good means first.</h3>
-          <p>AI will build whatever you ask for and fill every gap with the average. Before any screen gets made, agree on what a person must be able to do with it.</p>
+          <p>Ask AI for a screen and it fills the gaps you left with the most common answer. Before any screen gets made, agree on what a person must be able to do with it.</p>
         </article>
         <article class="job">
           <h3>Thirty apps should feel like one place.</h3>
-          <p>Whichever app you are in, home is never more than three steps away. Brian designed the navigation that about 30 apps came to share.</p>
+          <p>Whichever app you are in, home is never more than three steps away.</p><p class="done">Brian has done this. He designed the navigation that about 30 apps came to share.</p>
         </article>
         <article class="job">
           <h3>Never ask for the same thing twice.</h3>
-          <p>If someone typed an order number into one app, the next app should already know it.</p>
+          <p>Say someone typed an order number into one app. The next app should already know it.</p>
         </article>
         <article class="job">
           <h3>You shouldn’t have to redo an agent’s work to know it’s right.</h3>
-          <p>When an agent flags a duplicate payment, the reviewer should see both payments and exactly what matched, right there in the alert.</p>
+          <p>Say an agent flags a duplicate payment. The reviewer should see both payments and exactly what matched, right there in the alert.</p>
         </article>
     </div>
   </section>
   <section class="wrap split">
     <h2>Working with Helical</h2>
     <div class="body">
+      <p>A project ends in something you can use: a review of what you have and what to fix first, a working prototype of the hard part, or a design system your team and your AI tools can build from.</p>
       <p>Helical takes one project at a time. Before it starts, you agree on the problem, what gets delivered and what counts as finished.</p>
       <p><a class="tap" href="https://bfurg.com">See Brian’s portfolio</a></p>
-    </div>
-  </section>
-  <section class="wrap split">
-    <h2>A free tool</h2>
-    <div class="body">
-      <p>Check the contrast between your text and background colors.</p>
-      <p><a class="tap" href="/palette/">Open Palette check</a></p>
     </div>
   </section>
   <svg class="drawing end" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true" focusable="false">
@@ -175,6 +171,6 @@ footer{margin-top:clamp(4rem,6vw,5.5rem);padding-block:2rem 2.5rem;color:var(--q
     <a class="mail tap" href="mailto:brian@helical.design?subject=A%20project%20for%20Helical&body=What%20are%20people%20trying%20to%20do%3F%0A%0A%0AWhere%20are%20they%20getting%20stuck%3F%0A">brian@helical.design</a>
   </section>
 </main>
-<footer class="wrap">Helical Design LLC, Atlanta</footer>
+<footer class="wrap"><span>Helical Design LLC, Atlanta</span><a class="tap" href="/palette/">Palette check, a free contrast tool</a></footer>
 </body>
 </html>
