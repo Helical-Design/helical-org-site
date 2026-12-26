@@ -5,21 +5,22 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Palette check, by Helical</title>
 <meta name="description" content="Paste your colors and see every text and background pair that fails WCAG AA contrast, by how much, and the nearest shade that passes. Free, runs in your browser.">
-<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <style>
-@font-face{font-family:'Archivo';font-style:normal;font-display:swap;font-weight:100 900;font-stretch:62% 125%;src:url(../fonts/archivo-latin-wdth-normal.woff2) format('woff2-variations')}
+@font-face{font-family:'Archivo';font-style:normal;font-display:swap;font-weight:100 900;font-stretch:62% 125%;src:url(/fonts/archivo-latin-wdth-normal.woff2) format('woff2-variations')}
 
 :root{--family:'Archivo',system-ui,sans-serif;--mono:ui-monospace,'SF Mono',Menlo,Consolas,monospace;--body:1rem;--leading:1.55;--gutter:clamp(1.25rem,5vw,4rem);
---measure:36rem;--display:clamp(2rem,5vw,3.75rem);--display-leading:1.05;--display-tracking:-.01em;--display-weight:600;--display-var:'wdth' 118;
---lede:clamp(1.0625rem,1.5vw,1.25rem);--lede-leading:1.45;--lede-gap:1.25rem;--h2:.9375rem;--h2-weight:500;--h2-var:'wdth' 82;--h2-gap:1.25rem;
+--measure:36rem;--display:clamp(2rem,5vw,3.75rem);--display-leading:1.05;--display-tracking:-.035em;--display-weight:480;--display-var:'wdth' 100;
+--lede:clamp(1.0625rem,1.5vw,1.25rem);--lede-leading:1.45;--lede-gap:1.25rem;--h2:1.5rem;--h2-weight:480;--h2-var:'wdth' 100;--h2-gap:1.25rem;
 --hero-top:clamp(1.5rem,5vw,3.5rem);--section-gap:clamp(3rem,8vw,6rem);--row-pad:1.125rem;--button-radius:2px;
---paper:#F0EDE6;--sunken:#E4E0D8;--ink:#0A0A0A;--quiet:#5C5856;--signal:#D95F0A;--rule:#C8C4BC}
+--paper:#fff;--sunken:#f3f4f6;--ink:#14161a;--quiet:#5b616b;--signal:#e8590c;--rule:#c9cdd3}
 *,*::before,*::after{box-sizing:border-box}
 html{background:var(--paper);color:var(--ink);-webkit-text-size-adjust:100%}
 body{margin:0;font-family:var(--family);font-size:var(--body);line-height:var(--leading);font-weight:400}
 a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.18em}
 a:focus-visible,button:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .top{display:flex;justify-content:space-between;align-items:baseline;padding:var(--gutter) var(--gutter) 0;gap:1em}
+.toplink,.wordmark{min-height:44px;display:inline-flex;align-items:center}
 .wordmark{text-decoration:none;font-weight:600;display:inline-flex;align-items:center;gap:.6em}
 .wordmark svg{width:2.6em;height:auto;color:var(--ink)}
 .toplink{color:var(--quiet)}
@@ -28,7 +29,7 @@ section{max-width:var(--measure)}
 .hero{padding-top:var(--hero-top)}
 h1{font-size:var(--display);line-height:var(--display-leading);letter-spacing:var(--display-tracking);font-weight:var(--display-weight);margin:0;font-variation-settings:var(--display-var)}
 .lede{font-size:var(--lede);line-height:var(--lede-leading);margin:var(--lede-gap) 0 0}
-h2{font-size:var(--h2);line-height:1.2;font-weight:var(--h2-weight);margin:0 0 var(--h2-gap);font-variation-settings:var(--h2-var);color:var(--quiet)}
+h2{font-size:var(--h2);line-height:1.2;font-weight:var(--h2-weight);margin:0 0 var(--h2-gap);font-variation-settings:var(--h2-var);color:var(--ink)}
 .input,.result,.fixes,.handoff,.about{margin-top:var(--section-gap)}
 .result,.fixes{max-width:none}
 label{display:block;font-weight:500;margin-bottom:.5em}
@@ -85,11 +86,8 @@ code{font-family:var(--mono);font-size:.9em}
 <body>
 
 <header class="top">
-  <a class="wordmark" href="../"><svg viewBox="0 0 880 248" aria-hidden="true" focusable="false">
-<path d="M-220.0 124.0 A110 110 0 0 1 -5.6 89.5 M5.6 158.5 A110 110 0 0 0 220.0 124.0 M220.0 124.0 A110 110 0 0 1 434.4 89.5 M445.6 158.5 A110 110 0 0 0 660.0 124.0 M660.0 124.0 A110 110 0 0 1 874.4 89.5 M885.6 158.5 A110 110 0 0 0 1100.0 124.0 M1100.0 124.0 A110 110 0 0 1 1314.4 89.5" fill="none" stroke="currentColor" stroke-width="26" stroke-linecap="round"/>
-<path d="M-214.4 158.5 A110 110 0 0 0 0.0 124.0 M0.0 124.0 A110 110 0 0 1 214.4 89.5 M225.6 158.5 A110 110 0 0 0 440.0 124.0 M440.0 124.0 A110 110 0 0 1 654.4 89.5 M665.6 158.5 A110 110 0 0 0 880.0 124.0 M880.0 124.0 A110 110 0 0 1 1094.4 89.5 M1105.6 158.5 A110 110 0 0 0 1320.0 124.0" fill="none" stroke="currentColor" stroke-width="26" stroke-linecap="round"/>
-</svg>Helical</a>
-  <a class="toplink" href="../#start">Start a project</a>
+  <a class="wordmark" href="/">Helical</a>
+  <a class="toplink" href="/#start">Email Brian about a project</a>
 </header>
 
 <main>
@@ -130,19 +128,19 @@ oklch(62% 0.2 40)"></textarea>
 
   <section class="handoff" id="handoff">
     <h2>Fix the whole system</h2>
-    <p>A patched color is a start. A finished palette has every tone generated to a contrast target, a type scale, and a check in the build so the pairs cannot regress. That is part of every Helical project. Send this palette with your brief and you have a scope and a price by the next day.</p>
-    <a class="button" id="handoffLink" href="../#start">Start a project</a>
+    <p>A patched color is a start. If the same problem keeps coming back across your product, the fix is a system, and that is work Helical does.</p>
+    <a class="button" id="handoffLink" href="/#start">Email Brian about a project</a>
   </section>
 
   <section class="about">
     <h2>About this tool</h2>
-    <p>Free, from <a href="../">Helical</a>, a one-person UX studio in Atlanta. The math is the WCAG 2.1 relative-luminance formula, computed here rather than eyeballed. Your colors are never uploaded; a shared link carries them in the address itself.</p>
+    <p>Free, from <a href="/">Helical</a>, the Atlanta studio of Brian Furgason. The math is the WCAG 2.1 relative-luminance formula, computed here rather than eyeballed. Your colors are never uploaded; a shared link carries them in the address itself.</p>
   </section>
 </main>
 
 <footer class="foot">
-  <p>We use AI to move faster, not to think less.</p>
-  <p><a href="mailto:brian@helical.design">brian@helical.design</a> · Atlanta</p>
+  <p>Helical Design LLC, Atlanta</p>
+  <p><a href="mailto:brian@helical.design">brian@helical.design</a></p>
 </footer>
 
 <script>
