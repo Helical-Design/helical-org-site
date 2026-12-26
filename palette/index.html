@@ -12,8 +12,8 @@
 :root{--family:'Archivo',system-ui,sans-serif;--mono:ui-monospace,'SF Mono',Menlo,Consolas,monospace;--body:1rem;--leading:1.55;--gutter:clamp(1.25rem,5vw,4rem);
 --measure:36rem;--display:clamp(2rem,5vw,3.75rem);--display-leading:1.05;--display-tracking:-.035em;--display-weight:480;--display-var:'wdth' 100;
 --lede:clamp(1.0625rem,1.5vw,1.25rem);--lede-leading:1.45;--lede-gap:1.25rem;--h2:1.5rem;--h2-weight:480;--h2-var:'wdth' 100;--h2-gap:1.25rem;
---hero-top:clamp(1.5rem,5vw,3.5rem);--section-gap:clamp(3rem,8vw,6rem);--row-pad:1.125rem;--button-radius:2px;
---paper:#fff;--sunken:#f3f4f6;--ink:#14161a;--quiet:#5b616b;--signal:#e8590c;--rule:#c9cdd3}
+--hero-top:clamp(1.5rem,5vw,3.5rem);--section-gap:clamp(3rem,8vw,6rem);--row-pad:1.125rem;--button-radius:8px;
+--paper:#fff;--sunken:#f3f4f6;--ink:#14161a;--quiet:#5b616b;--signal:#4a3fe0;--rule:#c9cdd3}
 *,*::before,*::after{box-sizing:border-box}
 html{background:var(--paper);color:var(--ink);-webkit-text-size-adjust:100%}
 body{margin:0;font-family:var(--family);font-size:var(--body);line-height:var(--leading);font-weight:400}
@@ -80,6 +80,9 @@ code{font-family:var(--mono);font-size:.9em}
   .foot{flex-direction:column}
   .fixes li{grid-template-columns:1fr}
 }
+button,.button{border-radius:999px}
+.button{color:#fff}
+a{text-decoration-color:var(--signal)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
