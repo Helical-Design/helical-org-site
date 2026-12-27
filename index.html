@@ -52,7 +52,9 @@ h3{font-size:clamp(1.375rem,2vw,1.75rem);line-height:1.2;letter-spacing:-.012em}
 .job .done{color:var(--ink)}
 .body p+p:last-child{margin-top:.6rem}
 .body p+p{margin-top:1.1rem}
-.body .fields{color:var(--quiet);font-size:.9em}
+.fields{display:flex;flex-wrap:wrap;gap:.35rem 1.6rem;color:var(--quiet);font-size:1rem;margin-top:clamp(1.5rem,3vw,2.5rem);padding-block:1.1rem;border-block:1px solid var(--line)}
+.fields b{font-weight:500;color:var(--ink)}
+.fields span{white-space:nowrap}
 .last h2{font-size:clamp(2rem,4.6vw,4rem);line-height:1.08;letter-spacing:-.03em;max-width:17ch}
 .last p{margin-top:1.5rem;color:var(--quiet)}
 .mail{margin-top:1.5rem;font-size:clamp(1.25rem,2.4vw,2rem);letter-spacing:-.012em}
@@ -105,6 +107,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:cen
 <path d="M-12 78.8L0 81.9 12 84.2 24 85.0 36 84.3 48 82.1 60 79.1 72 76.2 84 73.9 96 72.8 108 73.2 120 75.1 132 78.2 144 82.0 156 85.7 168 88.6 180 90.4 192 90.9 204 90.4 216 89.7 228 89.5 240 90.6 252 93.4 264 98.1 276 104.6 288 112.2 300 120.1 312 127.3 324 132.9 336 136.3 348 137.8 360 138.1 372 138.2 384 138.8 396 140.7 408 143.9 420 148.0 432 152.1 444 155.3 456 156.2 468 154.3 480 149.2 492 141.5 504 131.9 516 121.8 528 112.1 540 103.6 552 96.8 564 91.8 576 88.7 588 87.3 600 87.8 612 90.1 624 94.4 636 101.1 648 110.3 660 122.3 672 136.9 684 154.0 696 173.0 708 193.3 720 214.3 732 235.2 744 255.3 756 273.9 768 290.5 780 304.5 792 315.5 804 323.3 816 327.5 828 328.2 840 325.3 852 319.0 864 309.6 876 297.4 888 282.8 900 266.4 912 248.4 924 229.4 936 210.0 948 190.5 960 171.5 972 153.6 984 137.1 996 122.5 1008 110.3 1020 100.7 1032 93.9 1044 90.2 1056 89.6 1068 92.2 1080 97.9 1092 106.6 1104 118.0 1116 131.8 1128 147.6 1140 165.1 1152 183.7 1164 203.1 1176 222.6 1188 241.8 1200 260.2 1212 277.3 1224 292.5 1236 305.6 1248 316.2 1260 324.0 1272 328.8 1284 330.5 1296 329.0 1308 324.4 1320 316.8 1332 306.4 1344 293.4 1356 278.2 1368 261.3 1380 243.0 1392 223.8 1404 204.3 1416 184.9 1428 166.2 1440 148.6 1452 132.7"/>
 <path d="M-12 352.5L0 352.6 12 353.0 24 353.6 36 354.2 48 354.4 60 353.9 72 352.5 84 350.2 96 347.1 108 343.5 120 339.9 132 337.0 144 335.1 156 334.7 168 335.8 180 337.9 192 340.6 204 343.1 216 345.0 228 345.8 240 345.2 252 343.3 264 340.1 276 335.8 288 330.9 300 325.6 312 320.5 324 315.6 336 311.1 348 306.5 360 301.7 372 296.3 384 290.2 396 283.8 408 277.3 420 271.4 432 267.1 444 264.9 456 265.5 468 269.0 480 275.1 492 283.2 504 292.3 516 301.6 528 310.3 540 317.9 552 324.1 564 328.6 576 331.1 588 331.7 600 330.1 612 326.3 624 320.1 636 311.5 648 300.4 660 286.8 672 270.9 684 253.0 696 233.6 708 213.4 720 192.9 732 172.8 744 153.7 756 136.4 768 121.2 780 108.7 792 99.1 804 92.8 816 89.8 828 90.2 840 93.9 852 100.7 864 110.3 876 122.6 888 137.2 900 153.6 912 171.6 924 190.6 936 210.0 948 229.5 960 248.5 972 266.4 984 282.9 996 297.5 1008 309.7 1020 319.3 1032 326.1 1044 329.8 1056 330.4 1068 327.8 1080 322.1 1092 313.4 1104 302.0 1116 288.2 1128 272.4 1140 254.9 1152 236.3 1164 216.9 1176 197.4 1188 178.2 1200 159.8 1212 142.7 1224 127.5 1236 114.4 1248 103.8 1260 96.0 1272 91.2 1284 89.5 1296 91.0 1308 95.6 1320 103.2 1332 113.6 1344 126.6 1356 141.8 1368 158.7 1380 177.0 1392 196.2 1404 215.7 1416 235.1 1428 253.8 1440 271.4 1452 287.3"/>
   </svg>
+  <div class="wrap"><p class="fields"><b>Experience across</b><span>Retail</span><span>Hospitality</span><span>Banking</span><span>Real estate</span><span>Distribution</span><span>Public sector</span><span>AI startups</span><span>Small business to enterprise</span></p></div>
   <section class="wrap split">
     <h2>What good looks like</h2>
     <div>
@@ -126,7 +129,6 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:cen
     <h2>Working with Helical</h2>
     <div class="body">
       <p>Our work spans business strategy, finance and UX, so design choices hold up as business choices.</p>
-      <p class="fields">Experience across retail, hospitality, banking, real estate, distribution, public sector and AI startups, from small businesses to large enterprises.</p>
       <p>Every engagement is close and hands-on, built around your users and your goals, without the long agency project.</p>
       <p>You leave with something you can use: a clear list of what to fix first, a working prototype, or a design system your team and AI tools can build from.</p>
       <p><a class="tap" href="https://bfurg.com">See past work</a></p>
